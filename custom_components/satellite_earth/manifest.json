@@ -1,0 +1,13 @@
+{
+  "domain": "satellite_earth",
+  "name": "Satellite Earth",
+  "codeowners": ["@liwei19920307"],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/liwei19920307/hass-satellite-earth",
+  "issue_tracker": "https://github.com/liwei19920307/hass-satellite-earth/issues",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "requirements": ["Pillow>=10.0.0"],
+  "version": "2.0.0"
+}

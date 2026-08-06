@@ -1,0 +1,60 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Choose satellite",
+        "description": "Public geostationary Earth satellite imagery",
+        "data": {
+          "satellite_id": "Satellite"
+        }
+      },
+      "view": {
+        "title": "Choose view",
+        "data": {
+          "view_id": "View"
+        }
+      },
+      "image": {
+        "title": "Resolution and refresh",
+        "description": "2k is a good default",
+        "data": {
+          "image_id": "Resolution",
+          "name": "Name",
+          "update_interval": "Update interval (seconds)",
+          "save_local": "Save to /local/satellite_earth",
+          "local_filename": "Local filename"
+        }
+      },
+      "fallback": {
+        "title": "Use default Himawari-8",
+        "description": "Could not load config. Will use: {url}",
+        "data": {
+          "name": "Name",
+          "update_interval": "Update interval (seconds)",
+          "save_local": "Save to /local/satellite_earth"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not fetch satellite config",
+      "no_views": "No views available"
+    },
+    "abort": {
+      "already_configured": "Already configured",
+      "image_not_found": "Image not found",
+      "no_images": "No images"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Satellite Earth options",
+        "data": {
+          "update_interval": "Update interval (seconds)",
+          "save_local": "Save to /local/satellite_earth",
+          "local_filename": "Local filename"
+        }
+      }
+    }
+  }
+}

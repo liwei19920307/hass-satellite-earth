@@ -1,0 +1,60 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "选择卫星",
+        "description": "使用公开的地球静止卫星图像源",
+        "data": {
+          "satellite_id": "卫星"
+        }
+      },
+      "view": {
+        "title": "选择视角",
+        "data": {
+          "view_id": "视角"
+        }
+      },
+      "image": {
+        "title": "分辨率与刷新",
+        "description": "建议面板背景用 2k；大屏可用 5k/8k",
+        "data": {
+          "image_id": "分辨率",
+          "name": "名称",
+          "update_interval": "刷新间隔（秒）",
+          "save_local": "保存到 /local/satellite_earth（用于主题背景）",
+          "local_filename": "本地文件名"
+        }
+      },
+      "fallback": {
+        "title": "使用默认 Himawari-8",
+        "description": "无法拉取卫星配置清单，将使用默认图像：{url}",
+        "data": {
+          "name": "名称",
+          "update_interval": "刷新间隔（秒）",
+          "save_local": "保存到 /local/satellite_earth（用于主题背景）"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "无法获取卫星配置",
+      "no_views": "该卫星没有可用视角"
+    },
+    "abort": {
+      "already_configured": "该图像源已配置",
+      "image_not_found": "找不到所选图像",
+      "no_images": "该视角没有可用分辨率"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Satellite Earth 选项",
+        "data": {
+          "update_interval": "刷新间隔（秒）",
+          "save_local": "保存到 /local/satellite_earth（用于主题背景）",
+          "local_filename": "本地文件名"
+        }
+      }
+    }
+  }
+}
